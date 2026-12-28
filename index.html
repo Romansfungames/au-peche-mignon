@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="img/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps:wght@400;900&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps&family=Jost:wght@400;500;600&display=swap">
 <style>
 /* Colours are taken from the shop's own macaron, marzipan and signage */
 :root{color-scheme:light;--pink:#F9CCD6;--blush:#FDEBEF;--fram:#B3123F;--grio:#4A0716;--pist:#D2DE86;--brio:#F6C469;--bisq:#F49A6C;--ink:#2B0A12;--blue:#0A5FA6;
@@ -13,7 +13,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px}
 body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 var(--text);overflow-x:clip}
-h1,h2,h3{font-family:var(--show);font-weight:900;line-height:1.05;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--show);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
 p{margin:0 0 .7em;text-wrap:pretty}a{color:inherit}img{display:block;max-width:100%;object-fit:cover}
 figure,ul{margin:0;padding:0;list-style:none}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
@@ -47,7 +47,7 @@ figure,ul{margin:0;padding:0;list-style:none}
 #menu{display:none;margin-left:auto;width:48px;height:48px;border:0;border-radius:50%;background:var(--fram);padding:13px;cursor:pointer}#menu svg{display:block;stroke:#fff;stroke-width:2.6;stroke-linecap:round}
 @media(max-width:980px){#menu{display:block;margin-block:12px}#top{flex-wrap:wrap}#top .logo img{height:66px}
 #top>ul{display:none;width:100%;max-height:calc(100dvh - 90px);overflow:auto;padding-bottom:20px;columns:2;column-gap:14px}#top.show>ul{display:block}
-#top>ul>li{break-inside:avoid;margin-bottom:6px}#top>ul>li>.t{font:900 22px/1.2 var(--show);padding:8px 6px}
+#top>ul>li{break-inside:avoid;margin-bottom:6px}#top>ul>li>.t{font:400 22px/1.2 var(--show);padding:8px 6px}
 #top li ul{position:static;visibility:visible;opacity:1;box-shadow:none;background:none;padding:0;min-width:0;transition:none}#top li ul .t{padding:10px 6px}}
 </style>
 <nav id="top" aria-label="Au Péché Mignon">
@@ -62,7 +62,7 @@ figure,ul{margin:0;padding:0;list-style:none}
 .hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,60px);align-items:center}
 .hero .big{width:min(100%,400px);height:auto;margin-bottom:26px}
 .hero h1{font-size:clamp(50px,7.2vw,104px);line-height:.92;color:var(--fram);display:block}
-.hero .to{font:900 clamp(24px,2.6vw,36px)/1.1 var(--show);margin:14px 0 26px;display:block}
+.hero .to{font:400 clamp(24px,2.6vw,36px)/1.1 var(--show);margin:14px 0 26px;display:block}
 .hero .hr{font-size:22px;font-weight:500;margin:16px 0 0}
 .plates{position:relative;aspect-ratio:1/.92}
 .plates .doily{position:absolute}.d0{width:80%;right:-4%;top:0}.d1{width:44%;left:-2%;bottom:0}.d2{width:33%;right:4%;bottom:-3%}
@@ -81,7 +81,7 @@ figure,ul{margin:0;padding:0;list-style:none}
 <style>
 .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 .duo>div{padding:clamp(56px,6vw,84px) max(5vw,18px) clamp(44px,5vw,70px)}
-.duo p{font:900 clamp(25px,2.7vw,38px)/1.18 var(--show);margin:0 0 22px;max-width:19em}
+.duo p{font:400 clamp(25px,2.7vw,38px)/1.18 var(--show);margin:0 0 22px;max-width:19em}
 .duo>div:first-child{background:var(--fram);color:#fff}.duo>div:first-child p{margin:0}.duo a:not(.btn){text-decoration-thickness:2px;text-underline-offset:5px}.duo a:not(.btn):hover{color:var(--pist)}
 .duo>div:last-child{background:var(--pist)}.duo .btn{background:var(--grio)}.duo .btn:hover{background:var(--fram)}
 </style>
@@ -103,7 +103,7 @@ figure,ul{margin:0;padding:0;list-style:none}
 .sin{background:var(--grio);color:var(--pink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .sin>img{width:100%;height:100%;min-height:340px}.sin>div{padding:clamp(48px,6.5vw,104px) clamp(20px,5vw,84px)}
 .sin h2{font-size:clamp(46px,6.4vw,92px);color:#fff;margin-bottom:26px}.sin p{font-size:19px;max-width:36em}
-.sin .last{font:900 clamp(25px,2.5vw,34px)/1.18 var(--show);color:var(--pist);margin:28px 0 0}
+.sin .last{font:400 clamp(25px,2.5vw,34px)/1.18 var(--show);color:var(--pist);margin:28px 0 0}
 @media(max-width:860px){.sin{grid-template-columns:1fr}}
 .strip{position:relative;background:#fff}
 .strip ul{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0;scrollbar-width:none}.strip ul::-webkit-scrollbar{display:none}
@@ -126,7 +126,7 @@ figure,ul{margin:0;padding:0;list-style:none}
 <style>
 .say{background:var(--pist)}.say h2{color:var(--grio)}
 .say .qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,52px) clamp(28px,5vw,80px);margin-top:34px}
-.say blockquote{margin:0}.say blockquote p{font-size:clamp(20px,1.8vw,24px);line-height:1.42;margin:0}.say .first{grid-column:1/-1}.say .first p{font:900 clamp(29px,3.9vw,54px)/1.12 var(--show);color:var(--fram);max-width:24em}
+.say blockquote{margin:0}.say blockquote p{font-size:clamp(20px,1.8vw,24px);line-height:1.42;margin:0}.say .first{grid-column:1/-1}.say .first p{font:400 clamp(29px,3.9vw,54px)/1.12 var(--show);color:var(--fram);max-width:24em}
 .say .src{margin:30px 0 0;font-weight:500}
 @media(max-width:760px){.say .qs{grid-template-columns:1fr}}
 </style>
@@ -142,7 +142,7 @@ figure,ul{margin:0;padding:0;list-style:none}
 .vis{background:var(--blush)}.vis .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,60px)}
 .vis img{width:100%;border-radius:6px}.vis .shop{aspect-ratio:3/2;object-position:60% 60%}
 .vis address{font-style:normal;margin-top:24px}.vis address p{margin:0}
-.vis .st{font:900 clamp(32px,4vw,56px)/1.05 var(--show);color:var(--fram)}.vis .st2{font-size:22px;margin-bottom:14px!important}.vis .hrs{font-size:22px;font-weight:600}
+.vis .st{font:400 clamp(32px,4vw,56px)/1.05 var(--show);color:var(--fram)}.vis .st2{font-size:22px;margin-bottom:14px!important}.vis .hrs{font-size:22px;font-weight:600}
 .vis .pk{font-size:20px;margin-top:22px}
 @media(max-width:860px){.vis .in{grid-template-columns:1fr}}
 </style>
@@ -167,7 +167,7 @@ figure,ul{margin:0;padding:0;list-style:none}
 .grp h2{font-size:clamp(34px,4vw,56px)}.gh img{width:100%;aspect-ratio:4/3;border-radius:6px;margin-top:20px}
 .wideph img{width:100%;aspect-ratio:16/7;border-radius:6px}
 .names{columns:2 250px;column-gap:44px}.names .it{padding:0 0 15px}.names h3{font:500 25px/1.25 var(--text);color:inherit;margin:0;text-wrap:pretty}.names .gf h3{color:var(--blue);font-weight:600}
-.note{font-size:19px;font-weight:500;max-width:40em}.big{font:900 clamp(27px,3.2vw,44px)/1.14 var(--show);color:var(--fram);margin:18px 0 0;max-width:22em}
+.note{font-size:19px;font-weight:500;max-width:40em}.big{font:400 clamp(27px,3.2vw,44px)/1.14 var(--show);color:var(--fram);margin:18px 0 0;max-width:22em}
 .lede{font-size:clamp(20px,1.7vw,23px);line-height:1.5;max-width:36em}.lede.wide{max-width:none;columns:2 380px;column-gap:56px;margin-bottom:44px}.lede2{max-width:42em}
 @media(max-width:760px){.grp{grid-template-columns:1fr}}
 .day{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:clamp(18px,3.5vw,50px);padding:28px 0;border-top:3px solid var(--ink);align-items:start}
@@ -180,8 +180,8 @@ figure,ul{margin:0;padding:0;list-style:none}
 @media(max-width:760px){.mos,.wed-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,4vw,56px)}.two h3{font-size:38px}
 .con{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}.con h2{font-size:30px;margin-bottom:8px}.con h2:nth-of-type(2){margin-top:36px}
-.tel{font:900 clamp(38px,4.8vw,68px)/1.05 var(--show);color:var(--fram);text-decoration:none;white-space:nowrap}.addr img{width:100%;aspect-ratio:3/2;border-radius:6px;object-position:60% 60%}
-address{font-style:normal}.addr .note{font-size:21px;margin:0}.addr .note:first-child{font:900 34px/1.1 var(--show);margin:20px 0 6px}.con .map{width:min(100%,586px);margin-top:32px;border-radius:6px}
+.tel{font:400 clamp(38px,4.8vw,68px)/1.05 var(--show);color:var(--fram);text-decoration:none;white-space:nowrap}.addr img{width:100%;aspect-ratio:3/2;border-radius:6px;object-position:60% 60%}
+address{font-style:normal}.addr .note{font-size:21px;margin:0}.addr .note:first-child{font:400 34px/1.1 var(--show);margin:20px 0 6px}.con .map{width:min(100%,586px);margin-top:32px;border-radius:6px}
 @media(max-width:760px){.con{grid-template-columns:1fr}}
 </style>
 <section class="view" data-v="breads"><header class="ph band boul"><div class="in"><div><h1>Sweet Breads</h1><p class="sub gfn">Gluten-Free items are listed in blue</p><nav class="sib"><a class="t" href="#breads" aria-current=page>BREADS</a><a class="t" href="#savory-breads">SAVORY BREADS</a><a class="t" href="#fresh-loaves">LOAVES OF BREAD</a><a class="t" href="#imported-cheeses">IMPORTED CHEESES</a></nav></div><figure class="doily "><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#lace"/></svg><img src="img/25.jpg" alt="Chocolate with Custard Croissants" loading=lazy></figure></div></header><div class="band pg boul-b"><div class="in"><section class="grp"><div class="gh"><h2>Croissant</h2><img src="img/35.jpg" alt="Plain Croissants" loading=lazy></div><div><div class="names"><div class="it"><h3>Plain</h3></div><div class="it"><h3>Almond</h3></div><div class="it"><h3>Almond &amp; Raspberry</h3></div><div class="it"><h3>Pain au Raisin</h3></div><div class="it"><h3>Pain au Chocolat</h3></div><div class="it"><h3>Chocolate with Custard</h3></div></div></div></section><section class="grp"><h2>Brioche</h2><div class="wideph"><img src="img/14.jpg" alt="Raisin and Blueberry Brioche" loading=lazy></div></section><section class="grp"><div class="gh"><h2>Danish*</h2><img src="img/31.jpg" alt="Assorted Danishes" loading=lazy></div><div><div class="names"><div class="it"><h3>Plain</h3></div><div class="it"><h3>Chocolate</h3></div><div class="it"><h3>Blueberry</h3></div><div class="it"><h3>Raisin</h3></div><div class="it"><h3>Guava Cheese</h3></div><div class="it"><h3>Poppyseed</h3></div><div class="it"><h3>Pecan</h3></div><div class="it"><h3>Cheese</h3></div><div class="it"><h3>Apricot</h3></div><div class="it"><h3>Apple</h3></div></div></div></section><section class="grp"><div class="gh"><h2>More</h2><img src="img/33.jpg" alt="Cinnamon Rolls and Sticky Buns" loading=lazy><img src="img/8.jpg" alt="Pear and apple shaped pastries" loading=lazy></div><div><div class="names"><div class="it"><h3>Cinnamon Rolls*</h3></div><div class="it"><h3>Sticky Buns*</h3></div><div class="it"><h3>Scones</h3></div><div class="it"><h3>Poire*</h3></div><div class="it"><h3>Pomme*</h3></div><div class="it"><h3>Punch</h3></div><div class="it gf"><h3>Blueberry Muffins</h3></div><div class="it gf"><h3>Carrot Cake Cream Cheese Muffins</h3></div><div class="it gf"><h3>Pumpkin Cream Cheese Muffins</h3></div></div><p class="note">*Available on Saturdays</p></div></section></div></div></section>
@@ -209,7 +209,7 @@ address{font-style:normal}.addr .note{font-size:21px;margin:0}.addr .note:first-
 
 <style>
 footer{background:var(--pink);text-align:center;padding:64px 18px 40px;position:relative}
-footer p{margin:0 0 4px}footer .nm{font:900 clamp(27px,3.2vw,42px)/1.1 var(--show);color:var(--fram);margin-bottom:14px}
+footer p{margin:0 0 4px}footer .nm{font:400 clamp(27px,3.2vw,42px)/1.1 var(--show);color:var(--fram);margin-bottom:14px}
 footer .so{display:flex;justify-content:center;gap:12px;margin:22px 0}footer .so a{background:var(--fram);color:#fff;text-decoration:none;border-radius:99px;padding:10px 24px;font-weight:500}footer .so a:hover{background:var(--grio)}footer small{font-size:15px}
 </style>
 <footer><p class="nm">Au Péché Mignon French Pastry Shop</p><p><a href="tel:+18506685533">(850) 668-5533</a></p><p>220 North Duval Street</p><p>Tallahassee FL 32301</p><p>Tuesday-Saturday: 10am-6pm</p>
