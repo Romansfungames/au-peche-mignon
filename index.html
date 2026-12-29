@@ -79,14 +79,22 @@ figure,ul{margin:0;padding:0;list-style:none}
 <div class="plates"><figure class="doily d0" style="--pos:50% 20%"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#lace"/></svg><img src="img/0.jpg" alt="Diplomat cake topped with kiwi, strawberries and berries"></figure><figure class="doily d1"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#lace"/></svg><img src="img/71.jpg" alt="Lemon and Raspberry Macaron"></figure><figure class="doily d2"><svg viewBox="0 0 200 200" aria-hidden="true"><use href="#lace"/></svg><img src="img/102.jpg" alt="Mini fruit tarts with berries"></figure></div></div></div>
 
 <style>
-.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
-.duo>div{padding:clamp(56px,6vw,84px) max(5vw,18px) clamp(44px,5vw,70px)}
-.duo p{font:400 clamp(25px,2.7vw,38px)/1.18 var(--show);margin:0 0 22px;max-width:19em}
-.duo>div:first-child{background:var(--fram);color:#fff}.duo>div:first-child p{margin:0}.duo a:not(.btn){text-decoration-thickness:2px;text-underline-offset:5px}.duo a:not(.btn):hover{color:var(--pist)}
-.duo>div:last-child{background:var(--pist)}.duo .btn{background:var(--grio)}.duo .btn:hover{background:var(--fram)}
+.soc{background:var(--fram);color:#fff;padding-block:clamp(30px,4vw,56px)}.soc .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px) minmax(0,400px);gap:clamp(16px,2vw,28px);align-items:center}
+.soc h2{font-size:clamp(28px,2.9vw,42px);font-weight:400;line-height:1.15;margin-bottom:20px}.soc .acts{display:flex;flex-wrap:wrap;gap:12px}.soc .btn{background:#fff;color:var(--fram)}.soc .btn:hover{background:var(--pist);color:var(--grio)}
+.soc .cell{container-type:inline-size;width:100%;max-width:400px;justify-self:center}.soc .box{position:relative;height:calc(147px + 66.67cqw);background:#fff;border-radius:6px;overflow:hidden}
+.soc .fbh{height:147px;padding-top:8px}.soc .fbh iframe{display:block;border:0;width:100%;height:132px}.soc .six{display:grid;grid-template-columns:repeat(3,1fr);gap:1px}.soc .six img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.soc .box .instagram-media{width:100%!important;min-width:0!important;max-width:none!important;margin:0!important;border:0!important}
+.soc blockquote.instagram-media{display:grid;place-items:center;height:100%;padding:40px 24px;text-align:center;font-size:20px}.soc .card{display:grid;place-items:center;height:100%;padding:24px;text-align:center;font-size:20px}.soc blockquote a,.soc .card{color:var(--fram);font-weight:600}
+@media(max-width:1100px){.soc .in{grid-template-columns:repeat(2,minmax(0,1fr))}.soc .say1{grid-column:1/-1}}
+@media(max-width:700px){.soc .in{grid-template-columns:1fr}.soc .fb{height:calc(147px + 33.33cqw)}}
+.gc{background:var(--pist);padding-block:clamp(22px,2.4vw,34px)}.gc .in{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+@media(min-width:761px){.hero{padding-block:8px 44px}.hero .in{max-width:1120px}}
+.gc p{font:400 clamp(22px,1.9vw,28px)/1.2 var(--show);margin:0}.gc .btn{background:var(--grio)}.gc .btn:hover{background:var(--fram)}
 </style>
-<div class="duo"><div><p>Visit our <a href="https://www.facebook.com/FrenchPastryTallahassee" target="_blank" rel="noopener">Facebook</a> or <a href="https://instagram.com/aupechemignon/" target="_blank" rel="noopener">Instagram</a> Pages for Frequent Updates, Daily Specials</p></div>
-<div><p>We do not have an online ordering platform, but you can purchase a gift card.</p><a class="btn t" href="https://squareup.com/gift/8ZB6DS783XKY1/order?external_source=postoffice-egift-widget">PURCHASE GIFT CARD</a></div></div>
+<section class="soc band"><div class="in"><div class="say1"><h2>Visit our Facebook or Instagram Pages for Frequent Updates, Daily Specials</h2><div class="acts"><a class="btn" href="https://www.instagram.com/aupechemignon/" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.facebook.com/FrenchPastryTallahassee" target="_blank" rel="noopener">Facebook</a></div></div>
+<div class="cell"><div class="box"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/aupechemignon/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"><a href="https://www.instagram.com/aupechemignon/" target="_blank" rel="noopener">See our photos on Instagram</a></blockquote></div></div>
+<div class="cell"><div class="box fb"><div class="fbh" data-page="https://www.facebook.com/FrenchPastryTallahassee"><a class="card" href="https://www.facebook.com/FrenchPastryTallahassee" target="_blank" rel="noopener">See our posts on Facebook</a></div><a class="six" href="https://www.facebook.com/FrenchPastryTallahassee" target="_blank" rel="noopener" aria-label="See our posts on Facebook"><img src="img/63.jpg" alt="Cake topped with raspberries" loading="lazy"><img src="img/73.jpg" alt="Macaron in six colors" loading="lazy"><img src="img/121.jpg" alt="Chocolate dipped strawberries" loading="lazy"><img src="img/14.jpg" alt="Raisin rolls" loading="lazy"><img src="img/80.jpg" alt="Boxes of chocolates" loading="lazy"><img src="img/51.jpg" alt="Quiche" loading="lazy"></a></div></div></div></section>
+<div class="gc band"><div class="in"><p>We do not have an online ordering platform, but you can purchase a gift card.</p><a class="btn t" href="https://squareup.com/gift/8ZB6DS783XKY1/order?external_source=postoffice-egift-widget">PURCHASE GIFT CARD</a></div></div>
 
 <style>
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -135,15 +143,6 @@ figure,ul{margin:0;padding:0;list-style:none}
 <blockquote><p>“I am gluten free and the pastries were so beautiful and really good. And the staff was SO nice and knowledgeable about the allergy and their baked goods.”</p></blockquote>
 <blockquote><p>“Best croissants in Tallahassee. Great service. Very clean shop.”</p></blockquote></div>
 <p class="src">From 5-star Google reviews</p></div></section>
-<style>
-.ig{background:var(--pink)}.ig .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center}
-.ig h2{font-size:clamp(40px,5.4vw,76px);color:var(--fram);margin-bottom:18px}.ig .btn{margin-top:24px}
-.ig .box{position:relative;width:100%;max-width:540px;justify-self:center}.ig .box .instagram-media{width:100%!important;min-width:0!important;max-width:540px!important;margin:0!important}
-.ig blockquote.instagram-media{background:#fff;border-radius:6px;padding:40px 24px;text-align:center;font-size:20px}.ig blockquote a{color:var(--fram);font-weight:600}
-@media(max-width:860px){.ig .in{grid-template-columns:1fr}}
-</style>
-<section class="ig band"><div class="in"><div><h2>Instagram</h2><p class="lede">Visit our Instagram Page for Frequent Updates, Daily Specials</p><a class="btn" href="https://www.instagram.com/aupechemignon/" target="_blank" rel="noopener">@aupechemignon</a></div>
-<div class="box"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/aupechemignon/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"><a href="https://www.instagram.com/aupechemignon/" target="_blank" rel="noopener">See our photos on Instagram</a></blockquote></div></div></section>
 <div class="strip"><ul id="strip" tabindex="0" aria-label="Photos"><li><img src="img/68.jpg" alt="Rows of colorful macaron" loading=lazy></li><li><img src="img/53.jpg" alt="Fruit and Cream Napoleon" loading=lazy></li><li><img src="img/3.jpg" alt="White Forest" loading=lazy></li><li><img src="img/22.jpg" alt="Mice" loading=lazy></li><li><img src="img/31.jpg" alt="Assorted Danishes" loading=lazy></li><li><img src="img/60.jpg" alt="Mango Buttercream birthday cake" loading=lazy></li><li><img src="img/102.jpg" alt="Mini fruit tarts with berries" loading=lazy></li><li><img src="img/17.jpg" alt="L&#x27;Opera" loading=lazy></li><li><img src="img/75.jpg" alt="Gift box of macaron with carnations" loading=lazy></li><li><img src="img/14.jpg" alt="Raisin and Blueberry Brioche" loading=lazy></li><li><img src="img/2.jpg" alt="Chocolate mousse cups and raspberry tarts" loading=lazy></li><li><img src="img/66.jpg" alt="Three cakes on doilies" loading=lazy></li><li><img src="img/9.jpg" alt="Ham &amp; Swiss Cheese Croissants" loading=lazy></li><li><img src="img/10.jpg" alt="Chocolate Mousse Cup" loading=lazy></li><li><img src="img/12.jpg" alt="Large Chocolate Bunnies" loading=lazy></li><li><img src="img/5.jpg" alt="Gold heart box of chocolates with a ribbon" loading=lazy></li></ul>
 <button id="pv" aria-label="Previous photos"><svg viewBox="0 0 22 22"><path d="M14 3 6 11l8 8"/></svg></button><button id="nx" aria-label="Next photos"><svg viewBox="0 0 22 22"><path d="m8 3 8 8-8 8"/></svg></button></div>
 
@@ -241,6 +240,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
 const st=$('#strip'),step=d=>st.scrollBy({left:d*st.firstElementChild.offsetWidth*1.02,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 $('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);
 st.onkeydown=e=>{if(e.key==='ArrowRight'){step(1);e.preventDefault()}if(e.key==='ArrowLeft'){step(-1);e.preventDefault()}};
+}</script>
+<script>{
+const b=document.querySelector('.soc .fbh');let done;
+const load=()=>{const w=Math.round(b.clientWidth);if(done||!w)return;done=1;
+  const f=document.createElement('iframe');f.title='Au Péché Mignon on Facebook';f.scrolling='no';
+  f.src='https://www.facebook.com/plugins/page.php?tabs=&small_header=false&adapt_container_width=true&width='+w+'&height=132&href='+encodeURIComponent(b.dataset.page);
+  b.replaceChildren(f)};
+load();addEventListener('hashchange',load);
 }</script>
 <script async src="https://www.instagram.com/embed.js"></script>
 </body></html>
